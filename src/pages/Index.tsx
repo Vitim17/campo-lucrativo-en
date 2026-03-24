@@ -1,9 +1,9 @@
 import { CheckCircle2, ShieldCheck, Leaf, TrendingUp, BookOpen, MessageCircle, Star, Clock, Zap, AlertTriangle, Users, Timer, Eye, Lock } from "lucide-react";
 import heroImg from "@/assets/hero-moringa.jpg";
-import kitImg from "@/assets/kit-mockup.jpg";
+import kitImg from "@/assets/Ebook-removebg-preview.png";
 import { useEffect, useState } from "react";
 
-const CTA_LINK = "#comprar";
+const CTA_LINK = "https://pay.cakto.com.br/fva3wjt_492715";
 
 const LiveCounter = () => {
   const [count, setCount] = useState(47);
